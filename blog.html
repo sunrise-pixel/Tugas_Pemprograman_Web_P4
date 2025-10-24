@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog - Maula adiba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+ </head>
+ <body>
+  <header class="site-header">
+   <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+   <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation" aria-controls="primary-navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+   </label>
+   <nav id="primary-navigation" aria-label="Primary">
+    <ul class="nav">
+     <li><a href="index.html">Home</a></li>
+     <li><a href="works.html">Works</a></li>
+     <li><a class="is-active" href="blog.html">Blog</a></li>
+    </ul>
+   </nav>
+  </header>
+
+  <main class="site-main">
+   <h1 class="page-title">Blog</h1>
+
+   <section class="posts-list" aria-label="Blog posts">
+    <article class="post">
+     <h3><a href="single-blog.html">Building Scalable Frontends with React & Tailwind</a></h3>
+     <p class="meta">18 Oct 2025 <span class="sep">|</span> <a href="#">Stack</a> <a href="#">Design</a></p>
+     <p>A look into how I approach building clean, modular, and scalable UIs using React and Tailwind CSS. From component structure to design consistency, this post shares the principles I rely on to keep interfaces maintainable as projects grow.</p>
+    </article>
+
+    <article class="post">
+     <h3><a href="single-blog-nextjs.html">Designing for Performance with Next.js & Tailwind</a></h3>
+     <p class="meta">18 Oct 2025 <span class="sep">|</span> <a href="#">Framework</a> <a href="#">Performance</a></p>
+     <p>Performance isn’t just about speed, it’s about user experience. In this post, I explore how Next.js and Tailwind help me craft responsive, lightweight interfaces that load fast without compromising design quality.</p>
+    </article>
+
+    <article class="post">
+     <h3><a href="single-blog-firebase.html">Simplifying Web Authentication with Firebase</a></h3>
+     <p class="meta">17 Oct 2025 <span class="sep">|</span> <a href="#">Authentication</a> <a href="#">Firebase</a></p>
+     <p>Implementing authentication can be tricky, but it doesn’t have to be painful. Here I break down my approach to integrating Firebase Auth into modern web apps, ensuring both security and a smooth user experience.</p>
+    </article>
+
+    <article class="post">
+     <h3><a href="single-blog-ai-enhancer.html">Behind the Build: My AI Image Enhancer Project</a></h3>
+     <p class="meta">16 Oct 2025 <span class="sep">|</span> <a href="#">AI</a> <a href="#">Enhancer</a></p>
+     <p>A behind-the-scenes look at developing an AI-powered web tool that sharpens and upscales images. I talk about the idea, tech stack, API integration challenges, and what I learned from building a product that real users rely on.</p>
+    </article>
+   </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+   <div class="socials" aria-label="Social Media">
+    <a href="https://www.instagram.com/maulaadibaa/" target="_blank" rel="noopener">
+          <img src="assets/images/instagram.png" alt="Instagram">
+        </a>
+        <a href="https://www.tiktok.com/@maulaadiba?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener">
+          <img src="assets/images/tiktok.png" alt="TikTok">
+        </a>
+        <a href="https://github.com/sunrise-pixel" target="_blank" rel="noopener">
+          <img src="assets/images/github.png" alt="GitHub">
+    </a>
+   </div>
+   <p class="copyright">Copyright ©2025 All rights reserved</p>
+  </footer>
+ </body>
+ </html>
